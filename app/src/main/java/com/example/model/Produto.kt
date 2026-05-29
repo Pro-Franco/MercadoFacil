@@ -2,8 +2,7 @@ package com.example.model
 
 /**
  * CLASSE DE MODELO (Entity/Model)
- * 
- * Para alunos:
+ *
  * Uma "Classe" funciona como uma "forma de bolo" ou um "gabarito".
  * Ela define quais informações (atributos) cada "Produto" em nosso aplicativo irá conter.
  * 

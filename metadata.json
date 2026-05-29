@@ -1,6 +1,6 @@
 {
   "name": "Lista de Compras",
-  "description": "Um aplicativo didático de Lista de Compras para mercado, com banco SQLite, código 100% comentado e focado no ensino de CRUD MOBILE para alunos.",
+  "description": "Um aplicativo didático de Lista de Compras para mercado, com banco SQLite, código 100% comentado e focado no ensino MOBILE.",
   "requestFramePermissions": [],
   "majorCapabilities": [""]
 }

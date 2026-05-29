@@ -48,8 +48,7 @@ import androidx.compose.ui.unit.dp
 
 /**
  * CLASSE PRINCIPAL (MainActivity)
- * 
- * Para alunos:
+ *
  * A MainActivity é a "porta de entrada" física do aplicativo Android.
  * Quando o usuário clica no ícone do aplicativo, o Android inicializa esta classe.
  * 
@@ -191,7 +190,7 @@ fun TelaListaCompras(viewModel: ListaComprasViewModel) {
             Column(
                 modifier = Modifier.fillMaxSize()
             ) {
-                // Banner Explicativo/Apoio para reforço didático dos alunos
+                // Banner Explicativo/Apoio
                 BannerDidatico()
 
                 // Se não houver nenhum item cadastrado no banco SQLite local, exibimos uma linda ilustração instrucional do carrinho vazio.
@@ -324,8 +323,6 @@ fun TelaListaCompras(viewModel: ListaComprasViewModel) {
 
 /**
  * COMPOSABLE: BannerDidatico
- * 
- * Pequeno cabeçalho instrutivo na tela para motivar os alunos na leitura dos códigos locais do SQLite.
  */
 @Composable
 fun BannerDidatico() {
@@ -726,7 +723,7 @@ fun DialogoSalvarEditarProduto(
         confirmButton = {
             Button(
                 onClick = {
-                    // Validação simplificada para alunos:
+                    // Validação simplificada
                     val nomeLongoSemEspacos = campoNome.trim()
                     val quantidadeInt = campoQtd.toIntOrNull() ?: 1
                     val precoDouble = campoPreco.toDoubleOrNull() ?: 0.0

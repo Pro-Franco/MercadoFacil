@@ -9,7 +9,7 @@ import android.util.Log
 import com.example.model.Produto
 
 /**
- * CONCEITOS BÁSICOS PARA ALUNOS INICIANTES:
+ * CONCEITOS BÁSICOS :
  * 
  * O que é SQLite?
  * SQLite é um banco de dados relacional (SQL) embarcado, leve e de código aberto.

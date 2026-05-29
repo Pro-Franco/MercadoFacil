@@ -1,13 +1,13 @@
 # MATERIAL DIDÁTICO E SLIDES DE AULA
 ## PROJETO: LISTA DE COMPRAS PARA MERCADO (SQLite + Compose)
-### Foco: Alunos em Programação Densenvolvimento para Dispositivos Moveis e Banco de Dados
+### Foco: Programação Densenvolvimento para Dispositivos Moveis e Banco de Dados
 
 Este documento completo foi preparado para auxiliar o professor na condução da aula, fornecendo uma **Apostila Didática Completa** e um **Roteiro Estruturado de Slides** prontos para apresentação na lousa ou projetor.
 
 ---
 
 # PARTE 1: APOSTILA DIDÁTICA DO PROJETO
-*Para leitura dos alunos e guia de estudo.*
+*Leitura guia de estudo.*
 
 ## 1. INTRODUÇÃO: O QUE VAMOS CONSTRUIR?
 Bem-vindas e bem-vindos ao desenvolvimento móvel! Hoje, você vai dar os primeiros passos no desenvolvimento de um aplicativo Android real de **Lista de Compras de Mercado**.
@@ -131,7 +131,7 @@ fun cadastrarProduto(produto: Produto): Long {
 2.  **Por que as operações com banco de dados devem ser executadas em uma linha paralela (Coroutine/Thread secundária) no aplicativo?**
 3.  **Qual a diferença entre usar o SQLite no próprio celular e usar um banco na nuvem como o Firebase? Liste 2 vantagens e 2 desvantagens.**
 
-### Desafios Práticos (Atividades Extras para os alunos evoluírem o app)
+### Desafios Práticos (Atividades Extras evoluír o app)
 *   **Desafio 1 (Nível Fácil):** Mude a mensagem padrão do estado de lista vazia no arquivo `MainActivity.kt` na função `EstadoListaVazia()`. Faça com que a explicação de como adicionar itens seja escrita em letras maiúsculas ou mude o ícone para outro de sua preferência.
 *   **Desafio 2 (Nível Médio):** Crie uma nova categoria fixa na lista de categorias do diálogo chamada "Açougue" ou "Padaria". Mapeie uma nova cor no método `obterAtributosCategoria(categoria)`.
 *   **Desafio 3 (Nível Avançado/Para nota):** Adicione um botão de "Limpar Tudo" na barra superior que exclua todos os produtos da tabela SQLite de uma única vez. Dica: você precisará criar um método chamado `excluirTodosOsProdutos()` em seu `DatabaseHelper.kt` que execute o comando SQL `DELETE FROM lista_compras` e chamá-lo de forma reativa do seu ViewModel.
@@ -147,8 +147,6 @@ fun cadastrarProduto(produto: Produto): Long {
 *   **Título:** Desenvolvendo com Banco de Dados e Kotlin
 *   **Subtítulo:** Lista de Mercado Inteligente e Prática
 *   **Apoio Visual:** Ilustração de um carrinho de mercado colorido no centro e o celular de controle.
-*   **Foco da Explicação:** Apresentar a aula aos alunos. Deixar claro que eles escreverão um aplicativo completo de ponta a ponta que funciona off-line utilizando o SQLite nativo do Android.
-*   **Pergunta de Interação com a Classe:** *"Quem aqui já foi ao mercado e esqueceu o papelzinho de compras em casa?"*
 
 ---
 
@@ -175,7 +173,7 @@ fun cadastrarProduto(produto: Produto): Long {
 
 ## [SLIDE 4] CRIANDO A TABELA DO MERCADO (SQL)
 *   **Visual do Framework:** Como estruturamos nossa planilha interna de dados:
-| Coluna | Tipo SQLite | Descrição para os alunos |
+| Coluna | Tipo SQLite | Descrição |
 | :--- | :--- | :--- |
 | `id` | INTEGER | Gerado por sequência automática (Ex: 1, 2, 3...). |
 | `nome_produto` | TEXT | Letras contendo o nome digitado (Ex: "Leite de Soja"). |
