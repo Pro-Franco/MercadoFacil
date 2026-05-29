@@ -5,7 +5,8 @@
 
 ### Foco: Programação, Desenvolvimento para Dispositivos Móveis e Banco de Dados
 
-Este documento completo foi preparado para auxiliar o professor na condução da aula, fornecendo uma **Apostila Didática Completa** e um **Roteiro Estruturado de Slides** prontos para apresentação na lousa ou projetor.
+Este documento completo foi preparado para auxiliar o professor na condução da aula, fornecendo uma
+**Apostila Didática Completa** e um **Roteiro Estruturado de Slides** prontos para apresentação na lousa ou projetor.
 
 ---
 
@@ -17,9 +18,11 @@ Este documento completo foi preparado para auxiliar o professor na condução da
 
 ## 1. INTRODUÇÃO: O QUE VAMOS CONSTRUIR?
 
-Bem-vindas e bem-vindos ao desenvolvimento móvel! Hoje, você vai dar os primeiros passos no desenvolvimento de um aplicativo Android real de **Lista de Compras de Mercado**.
+Bem-vindas e bem-vindos ao desenvolvimento móvel! Hoje, você vai dar os primeiros passos no desenvolvimento de um aplicativo
+ Android real de **Lista de Compras de Mercado**.
 
-Imagine que você vai ao supermercado e precisa controlar o que está colocando no carrinho, o preço estimado de cada produto e o valor total para não estourar o orçamento no caixa. Esse aplicativo faz exatamente isso!
+Imagine que você vai ao supermercado e precisa controlar o que está colocando no carrinho, o preço estimado de cada produto
+ e o valor total para não estourar o orçamento no caixa. Esse aplicativo faz exatamente isso!
 
 Para construí-lo, usaremos tecnologias modernas da indústria:
 
@@ -35,7 +38,8 @@ Para criar nosso aplicativo, você precisa entender algumas palavras mágicas qu
 
 ### Variável
 
-Pense na variável como uma pequena caixa etiquetada na memória do celular. Guardamos informações dentro dela (como um texto ou um número) para usar mais tarde.
+Pense na variável como uma pequena caixa etiquetada na memória do celular. Guardamos informações dentro dela (como um texto
+ou um número) para usar mais tarde.
 
 ### Exemplos
 
@@ -48,7 +52,8 @@ val precoItem = 5.50
 
 ### Função
 
-É um bloco de código que realiza uma ação bem específica. É como ligar um liquidificador: você aperta o botão (chama a função) e ele processa o conteúdo.
+É um bloco de código que realiza uma ação bem específica. É como ligar um liquidificador: você aperta o botão (chama a função)
+ e ele processa o conteúdo.
 
 ### Exemplos
 
@@ -79,7 +84,8 @@ O objeto `Arroz` é um produto real criado a partir da classe `Produto`.
 
 ### Banco de Dados
 
-Um armário super organizado onde as informações ficam guardadas de forma segura e permanente, mesmo que você desligue o celular ou feche o aplicativo.
+Um armário super organizado onde as informações ficam guardadas de forma segura e permanente, mesmo que você desligue
+o celular ou feche o aplicativo.
 
 ---
 
